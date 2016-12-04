@@ -21,6 +21,7 @@ Head over to http://backlog.joel.kortelainen.pro/ and register. That's it! You c
 * Full CRUD system for data managing
 * Data filtering; filter results by title, genre or completion status.
 * Data pagination
+* AWS hosting
 
 ### Not implemented
 
