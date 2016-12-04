@@ -37,3 +37,8 @@ This open a modal for inserting the game information
 
 Editing and deleting entries becomes available by clicking the top right of each game card  
 ![edit_delete](http://i.imgur.com/q6244YG.png)
+
+## Amazon Web Services
+
+As mentioned in the opening paragraph, the application runs on 64bit Windows Server 2012 running IIS 8.5, provided by Amazon Elastic Beanstalk. It it hosted on Amazon Elastic Compute Cloud (EC2) instance under my personal domain. The MySQL database is provided by Amazon Relation Database Service (RDS). The database was previously running on JAMK's internal  Labranet, but since Labranet is inaccessible from outside sources I decided to migrate the database to RDS.  
+It took some time to learn the AWS ropes and set up everything correctly, around 12 hours I think. But in the end it was definitely worth it.
