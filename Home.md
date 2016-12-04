@@ -69,3 +69,23 @@ When the user logs in, their username is stored in a session variable. On each p
 ### Database
 
 Database queries are made with prepared statements in order to ensure the safety of the database. When editing the entries, the data of each entry is stored in an application variable and nothing gets passed via URL variables.
+
+## Error handling
+
+Any possible errors and other information that might be relevant to the user gets thrown to the UI layer and is displayed in a highly visible section of the page. This information includes e.g. game was added/deleted from the database and database connection cannot be established.
+
+## Classes
+
+There are only 3 custom classes in this project
+
+### Database.cs
+
+This class, as the name suggests, handles the all the database related stuff. Possible errors are thrown to the UI layer and displayed to the user. 
+
+### Validator.cs
+
+Validator class validates the user inputs when registering. It checks the sanity of the username, password and the email address. The registering only happens when the validator returns true for all three sections.
+
+### Registeration.cs
+
+The registeriation class gets called after the submitted information passes the validation. This class generates the verification hash and calls the database class to add a new user.
