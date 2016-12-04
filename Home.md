@@ -14,11 +14,18 @@ Head over to http://backlog.joel.kortelainen.pro/ and register. That's it! You c
 
 ## Features
 
+### Implemented
+
 * Registering system
 * MySQL database as a data storage
 * Full CRUD system for data managing
 * Data filtering; filter results by title, genre or completion status.
 * Data pagination
+
+### Not implemented
+
+* Email verification
+* Game progression statistics
 
 ## Database
 
@@ -42,3 +49,22 @@ Editing and deleting entries becomes available by clicking the top right of each
 
 As mentioned in the opening paragraph, the application runs on 64bit Windows Server 2012 running IIS 8.5, provided by Amazon Elastic Beanstalk. It it hosted on Amazon Elastic Compute Cloud (EC2) instance under my personal domain. The MySQL database is provided by Amazon Relation Database Service (RDS). The database was previously running on JAMK's internal  Labranet, but since Labranet is inaccessible from outside sources I decided to migrate the database to RDS.  
 It took some time to learn the AWS ropes and set up everything correctly, around 12 hours I think. But in the end it was definitely worth it.
+
+## Security
+
+### Account
+
+Username must be between 1-10 characters long and cannot include any special character.  
+Password must be between 6-20 characters long and also cannot include any special character.    
+
+Passwords are hashed via SHA1 cryptographic hashing function. A separate hash is generated on registeration for account verification, but sadly I didn't have enough time to implement the verification email system.  
+
+The validity of the email address is being checked via regular expression, so it just verifies that the email is in correct form instead of checking that it actually exists.
+
+### Navigation
+
+When the user logs in, their username is stored in a session variable. On each page of the application where user specific data is being handled, the username is being checked and the user is automatically redirected to the login screen if needed. In order to correctly end the session, user needs to click the sign out button.
+
+### Database
+
+Database queries are made with prepared statements in order to ensure the safety of the database. When editing the entries, the data of each entry is stored in an application variable and nothing gets passed via URL variables.
