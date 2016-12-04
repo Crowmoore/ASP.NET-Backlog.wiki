@@ -23,3 +23,17 @@ Head over to http://backlog.joel.kortelainen.pro/ and register. That's it! You c
 ## Database
 
 ![database](http://i.imgur.com/oXIU5c4.png)
+
+## Screenshots
+
+This is the main view of the application  
+![main](http://i.imgur.com/UaEnFPf.jpg)  
+
+Add a new game by clicking the + icon in the bottom right corner  
+![add-new](http://i.imgur.com/XxxlSXG.png)  
+
+This open a modal for inserting the game information  
+![new](http://i.imgur.com/BTFicqC.png)  
+
+Editing and deleting entries becomes available by clicking the top right of each game card  
+![edit_delete](http://i.imgur.com/q6244YG.png)
