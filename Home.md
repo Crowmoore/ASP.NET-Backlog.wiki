@@ -28,6 +28,17 @@ Head over to http://backlog.joel.kortelainen.pro/ and register. That's it! You c
 * Email verification
 * Game progression statistics
 
+## Tools and technologies
+
+* Microsoft Visual Studio Community 2015
+* .NET Framework 4.6
+* Materialize.js 0.97.8
+* Materialize.css 0.97.8
+* GIMP 2 for graphical assets
+* AWS RDS MySQL database
+* AWS Elastic Beanstalk
+* AWS EC2
+
 ## Database
 
 ![database](http://i.imgur.com/oXIU5c4.png)
@@ -89,3 +100,21 @@ Validator class validates the user inputs when registering. It checks the sanity
 ### Registeration.cs
 
 The registeriation class gets called after the submitted information passes the validation. This class generates the verification hash and calls the database class to add a new user.
+
+## Development time
+
+|Topic | Time (hours) |
+|------|--------------|
+|Project setup, login & register views | 3 |
+|Material design, login & register logics | 5 |
+|Main view with dummy data | 5 |
+|Database controls | 3 |
+|Figuring out a nice way to edit data | 10 |
+|Search functionality | 3 |
+|Resolving VS designer file corruption | 3 |
+|Implement data editing | 2 |
+|Learning and implementing AWS publishing | 10 |
+|Setup and migrate database to AWS | 5 |
+|Pagination | 1 |
+|Final touches and fixes | 3 |
+|Total | 53 |
