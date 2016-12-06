@@ -32,6 +32,7 @@ Head over to http://backlog.joel.kortelainen.pro/ and register. That's it! You c
 
 * Microsoft Visual Studio Community 2015
 * .NET Framework 4.6
+* jQuery 2.1.1
 * Materialize.js 0.97.8
 * Materialize.css 0.97.8
 * GIMP 2 for graphical assets
@@ -118,3 +119,14 @@ The registeriation class gets called after the submitted information passes the 
 |Pagination | 1 |
 |Final touches and fixes | 3 |
 |Total | 53 |
+
+## Final words
+
+I'm fairly happy of how the project ended up. Of course in order for this to be an actual service, there are still features that need implementing e.g. email verification system, ability to recover lost password and change the password. Also a proper mobile support would have been nice. The application currently works on mobile but it is definitely not a very user friendly experience.  
+
+I'm happy about the visual look of the application. What I really wanted to do, was to include the data editing within the game cards but after a few hours of prototyping I just couldn't get it to work nicely.  
+Another thing worth mentioning is the Amazon hosting. It took some time to figure out, but in the end it paid off. Being able to publish straight from the IDE and have the application up and running within minutes is pretty nice.  
+
+One thing that requires further study is binding data to dynamically created elements and reading it. It works on some occasions but I had a few situations where I just couldn't figure it out.  
+
+Overall the application has a few hits and a few misses. Around 20 hours more work and the features I mentioned could be implemented. My rating is 3/5 on an amateur scale.
