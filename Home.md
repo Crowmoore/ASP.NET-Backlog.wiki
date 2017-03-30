@@ -2,7 +2,7 @@
 
 ## What is Backlog?
 
-Backlog is a service that helps users keep track of their games. It offers a simple (and hopefully intuitive) user interface based on Material Design. The MySQL database is provided by AWS RDS service and the application is running on AWS Elastic Beanstalk environment. This application is based on my [WPF Backlog application](https://github.com/Crowmoore/WPF-Backlog) and it is written in ASP.NET as a part of ASP.NET Programming -course at JAMK University of Applied Sciences.
+Backlog is a service that helps users keep track of their games. It offers a simple (and hopefully intuitive) user interface based on Material Design. The MySQL database is provided by AWS RDS service and the application is running in AWS Elastic Beanstalk environment. This application is based on my [WPF Backlog application](https://github.com/Crowmoore/WPF-Backlog) and it is written in ASP.NET as a part of ASP.NET Programming -course at JAMK University of Applied Sciences.
 
 ## Creator
 
